@@ -9,3 +9,4 @@
 | [gamemode].likes.bypass-cost    | [gamemode].likes      | op            | Allows to  bypass payment for liking and disliking   |
 | [gamemode].likes.admin          |                       | op            | Allows to use `/[gamemode_admin] likes`              |
 | [gamemode].likes.admin.settings | [gamemode].likes.admin| op            | Allows to use `/[gamemode_admin] likes settings`     |
+| [gamemode].likes.icon.X         |                       |               | Allows to set custom icon (x is Material) for player |
