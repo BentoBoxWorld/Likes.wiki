@@ -14,7 +14,7 @@ These placeholders are available in all currently available gamemodes ([BSkyBloc
 
 ## LikesAddon placeholders for gamemode addons
 
-**Available player placeholders in 1.7.0.**
+**Available player placeholders in 2.0.0.**
 
 | Placeholder | Description | Version |
 |-------------------------------------------------------|--------------------------------------------------------------------------------|-----------|
@@ -24,9 +24,11 @@ These placeholders are available in all currently available gamemodes ([BSkyBloc
 | `%[gamemode]_likes_addon_island_dislikes_place%` | Island place by dislikes count | 1.7.0 |
 | `%[gamemode]_likes_addon_island_rank_count%` | Rank number (likes - dislikes) that are set to player island | 1.7.0 |
 | `%[gamemode]_likes_addon_island_rank_place%` | Island place by rank | 1.7.0 |
+| `%[gamemode]_likes_addon_island_stars_value%` | Stars value that are set to player island | 2.0.0 |
+| `%[gamemode]_likes_addon_island_stars_place%` | Island place by stars value | 2.0.0 |
 
 
-**Available top placeholders in 1.7.0.**
+**Available top placeholders in 2.0.0.**
 
 In all placeholders below X must be replaced to integer from 1 to 10. Returned value can be empty.
 
@@ -41,6 +43,9 @@ In all placeholders below X must be replaced to integer from 1 to 10. Returned v
 | `%[gamemode]_likes_addon_top_rank_owner_name_X%` | Island owner name who are in place X by rank | 1.7.0 |
 | `%[gamemode]_likes_addon_top_rank_island_name_X%` | Island name which are in place X by rank | 1.7.0 |
 | `%[gamemode]_likes_addon_top_rank_count_X%` | Rank value for island that are in place X by rank | 1.7.0 |
+| `%[gamemode]_likes_addon_top_stars_owner_name_X%` | Island owner name who are in place X by stars | 2.0.0 |
+| `%[gamemode]_likes_addon_top_stars_island_name_X%` | Island name which are in place X by stars | 2.0.0 |
+| `%[gamemode]_likes_addon_top_stars_count_X%` | Stars value for island that are in place X by stars | 2.0.0 |
 
 ## Usage examples
 ### Displaying Top 10 by like count in BSkyBlock
