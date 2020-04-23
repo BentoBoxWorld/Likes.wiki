@@ -32,11 +32,14 @@ Possible values returned:
 	* `likes`: Long object that represents number of likes added by players. (`Entry<String, Long>`)
 	* `dislikes`: Long object that represents number of dislikes added by players. (`Entry<String, Long>`)
 	* `rank`: Long object that represents rank calculated from likes and dislikes. (`Entry<String, Long>`)
+	* `stars`: Double object that represents stars added by players. (`Entry<String, Double>`)
 	* `placeByLikes`: Long object that represents index of island in list that is sorted by like count. (`Entry<String, Long>`)
 	* `placeByDislikes`: Long object that represents index of island in list that is sorted by dislike count. (`Entry<String, Long>`)
 	* `placeByRank`: Long object that represents index of island in list that is sorted by rank number. (`Entry<String, Long>`)
+	* `placeByStars`: Long object that represents index of island in list that is sorted by stars value. (`Entry<String, Long>`)
 	* `likedBy`: List of UUID who has liked this island. (`Entry<String, List<UUID>>`)
 	* `dislikedBy`: List of UUID who has disliked this island. (`Entry<String, List<UUID>>`)  
+	* `staredBy`: Map of UUID who has added stars to this island, and how many. (`Entry<String, Map<UUID, Integer>>`)  
 
 
 ### Get Top Ten Ratings: `top-ten-likes`
@@ -46,7 +49,7 @@ Possible values returned:
  * Returns top 10 islands and their corresponding value in top, that is defined by type. 
  * @param worldName Name of the world (Overworld) the island is in, not null.
  * @param type String that represents a type of top, may be null.
- *             Valid values: LIKES, DISLIKES, RANK
+ *             Valid values: LIKES, DISLIKES, RANK, STARS
  * @return a Linked Hash Map that contains islands ordered by their place in top and rating value,
  *         or empty map if top is empty.
  */
